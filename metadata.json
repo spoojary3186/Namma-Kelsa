@@ -1,0 +1,6 @@
+{
+  "name": "Namma-Kelsa",
+  "description": "A local labor marketplace connecting daily wage workers with customers directly. Features include worker profiles, skill search, availability updates, and ratings.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": []
+}
